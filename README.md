@@ -1,6 +1,4 @@
 
-<h1 align="center">
- So you finally landed on my profile!  
  <h1 align="center">
 My name is Sai
   <a target="_blank">
